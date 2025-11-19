@@ -1,0 +1,35 @@
+=== RECEIPT ===
+Customer: Ryce
+
+friesx3 = PHP 192.36
+
+Subtotal: ₱192.36
+VAT: ₱23.08
+TOTAL: ₱215.44
+
+====================
+
+=== RECEIPT ===
+Customer: ryce
+
+betadinex1 = PHP 135.63
+
+Subtotal: ₱135.63
+VAT: ₱0.00
+TOTAL: ₱135.63
+
+====================
+
+=== RECEIPT ===
+Customer: Ryce
+
+coughdropsx3 = PHP 159.42
+saladx2 = PHP 104.24
+
+Subtotal: ₱263.66
+Discount: -₱7.97
+VAT: ₱0.00
+TOTAL: ₱255.69
+
+====================
+
